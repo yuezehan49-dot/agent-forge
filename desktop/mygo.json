@@ -1,0 +1,7 @@
+{
+  "name": "AgentForge",
+  "identifier": "com.agentforge.desktop",
+  "version": "1.0.0",
+  "i18n": { "dir": "locales", "source": "en" },
+  "macos": { "dmgTitle": "AgentForge 智铸台" }
+}

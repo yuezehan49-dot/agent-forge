@@ -1,0 +1,5 @@
+# 编译产物
+/agent-forge-desktop
+/desktop
+*.app
+/dist/

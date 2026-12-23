@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AgentForge · 智铸台</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%25' stop-color='%233b5bdb'/><stop offset='100%25' stop-color='%237c3aed'/></linearGradient></defs><rect width='36' height='36' rx='9' fill='url(%23g)'/><path d='M18 7l9 5.2v11.6L18 29l-9-5.2V12.2L18 7z' fill='none' stroke='%23ffffff' stroke-width='2.1' stroke-linejoin='round'/><path d='M18 12.5l4.6 7.5h-9.2L18 12.5z' fill='%23ffffff'/><circle cx='18' cy='23' r='1.7' fill='%23fbbf24'/></svg>" />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      try {
+        var saved = localStorage.getItem("af:theme")
+        var preferDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches
+        if (saved === "dark" || (!saved && preferDark)) {
+          document.documentElement.classList.add("dark")
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      if (!(window.CSS && CSS.supports("color", "color-mix(in oklab, red, blue)"))) {
+        window.__blueprintUnsupported = true
+        document.getElementById("root").innerHTML =
+          '<div style="max-width:32rem;margin:15vh auto;padding:0 24px;font:16px/1.7 -apple-system,sans-serif;color:#1e293b">' +
+          '<h1 style="font-size:22px">浏览器版本太旧，无法渲染 AgentForge 界面</h1>' +
+          '<p>请将 Safari 升级到 16.4 及以上，或改用最新版 Chrome / Edge 打开当前网址。</p>' +
+          '<p style="color:#64748b">也可以改用终端模式：双击目录里的「启动引擎.command」。</p></div>'
+      }
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
