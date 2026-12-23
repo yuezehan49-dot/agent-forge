@@ -51,7 +51,6 @@
 13. [代码入口地图](#代码入口地图)
 14. [测试、评测与功能排期](#测试评测与功能排期)
 15. [常见问题（FAQ）](#常见问题faq)
-16. [开源许可与致谢](#开源许可与致谢)
 
 ---
 
@@ -613,11 +612,3 @@ cd web && npm run build && npm run lint
 
 在「模型设置」页面选择 **「OpenAI 格式的中转或其他服务」**，将接口地址填到 `/v1` 为止（如 `http://127.0.0.1:11434/v1` 或中转地址），填写对应模型名与 Key 即可测试连接并保存。
 </details>
-
----
-
-## 开源许可与致谢
-
-本项目基于 **[MIT License](LICENSE)** 开源。
-
-本项目是在开源项目 [`hubooooooo/agent-workshop`](https://github.com/hubooooooo/agent-workshop)（MIT 协议）基础上，进行深度视觉重构、架构能力扩展与工作台体验升级的定制衍生版本。原始版权声明与 MIT 许可条款完整保留于 [LICENSE](LICENSE)。
