@@ -202,7 +202,7 @@ for block in tool_calls:
 ## 试一下
 
 ```sh
-cd agent-workshop
+cd agent-forge
 python s04_hooks/code.py
 ```
 

@@ -173,7 +173,7 @@ except Exception:
 ## 试一下
 
 ```sh
-cd agent-workshop
+cd agent-forge
 python s09_memory/code.py
 ```
 

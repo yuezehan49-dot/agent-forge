@@ -188,7 +188,7 @@ complete_task(tests.id)     # ✓ Completed
 ## 试一下
 
 ```sh
-cd agent-workshop
+cd agent-forge
 python s10_task_system/code.py
 ```
 

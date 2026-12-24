@@ -1,6 +1,6 @@
 # 追问：把一个模糊的点子问清楚
 
-来自 Agent 工坊引擎的「新建产品」追问规则（blueprint/knowledge/prompts/chat_intake_agent.md），改写成在对话里直接执行的版本。
+来自 AgentForge（智铸台）引擎的「新建产品」追问规则（blueprint/knowledge/prompts/chat_intake_agent.md），改写成在对话里直接执行的版本。
 
 ## 为什么这样问
 

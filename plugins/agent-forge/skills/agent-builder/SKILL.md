@@ -1,11 +1,11 @@
 ---
 name: agent-builder
-description: 按已经确认的 PRD.md 和 方案.md（技术方案）开发 AI Agent 产品：搭代码骨架、实现工具与系统提示词、加上权限 / 容错 / 日志 / 测试，做到可运行、可交付。当用户说「按方案开始开发」「把这个 Agent 做出来」「生成代码骨架」「照 PRD 写代码」，或者手上已有 agent-prd 技能（或 Agent 工坊引擎）产出的 PRD.md / 方案.md 并想进入开发时使用；方案确认后用户提出改代码、加功能，也用这个技能。还没有需求文档和技术方案、只有一个点子时，不要直接写代码，先用 agent-prd 技能把需求和方案做出来。
+description: 按已经确认的 PRD.md 和 方案.md（技术方案）开发 AI Agent 产品：搭代码骨架、实现工具与系统提示词、加上权限 / 容错 / 日志 / 测试，做到可运行、可交付。当用户说「按方案开始开发」「把这个 Agent 做出来」「生成代码骨架」「照 PRD 写代码」，或者手上已有 agent-prd 技能（或 AgentForge（智铸台）引擎）产出的 PRD.md / 方案.md 并想进入开发时使用；方案确认后用户提出改代码、加功能，也用这个技能。还没有需求文档和技术方案、只有一个点子时，不要直接写代码，先用 agent-prd 技能把需求和方案做出来。
 ---
 
 # agent-builder：把确认过的方案做成 Agent 产品
 
-这是 Agent 工坊流程的开发环节，接在 `agent-prd` 后面：
+这是 AgentForge（智铸台）流程的开发环节，接在 `agent-prd` 后面：
 
 ```
 点子 ──agent-prd──▶ PRD.md + 方案.md ──用户确认──▶ agent-builder ──▶ 可运行、可交付的 Agent
@@ -17,7 +17,7 @@ description: 按已经确认的 PRD.md 和 方案.md（技术方案）开发 AI 
 
 ## 开工前：确认输入
 
-1. **找到 PRD.md 和 方案.md**。agent-prd 默认放在 `docs/{产品名}/`；Agent 工坊引擎放在 `out/{产品名}/`。找不到就问用户在哪。
+1. **找到 PRD.md 和 方案.md**。agent-prd 默认放在 `docs/{产品名}/`；AgentForge（智铸台）引擎放在 `out/{产品名}/`。找不到就问用户在哪。
 2. **没有这两份文件**：不要凭一句话直接开写。告诉用户先用 agent-prd 把需求和方案做出来，原因是没有方案时写出的代码方向一错就要整个返工。用户坚持要先看个能跑的原型时，可以用 `scripts/init_agent.py --level 0` 生成最小骨架，并明确告诉他这只是演示，不是产品。
 3. **看方案的状态和待确认清单**。还有没回答的「需求问题」时，告诉用户哪些地方会按默认假设实现，请他确认可以先这样开工。所有按假设实现的地方，都要记进项目 README 的「按默认假设实现」一节，以后他回答了问题才知道要改哪里。
 
@@ -56,7 +56,7 @@ level 0～4 依次是：最小循环、加读写工具与生产基础（配置�
 ## 代码放在哪
 
 - 用户自己的项目：放在项目里合适的位置（通常是项目根目录或 `{产品名}/`），开工前告诉用户。
-- PRD 和方案来自 Agent 工坊引擎的 `out/{产品名}/`：代码只能写进 `out/{产品名}/skeleton/`，这是引擎的规矩（`verify` 只检查这个目录）。
+- PRD 和方案来自 AgentForge（智铸台）引擎的 `out/{产品名}/`：代码只能写进 `out/{产品名}/skeleton/`，这是引擎的规矩（`verify` 只检查这个目录）。
 
 ## 生产级验收标准
 
@@ -99,6 +99,6 @@ level 0～4 依次是：最小循环、加读写工具与生产基础（配置�
 - `references/subagent-pattern.py`：子 Agent 上下文隔离
 - `scripts/init_agent.py`：项目脚手架（level 0～4）
 
-**组件参考**（方案里的组件编号对应的参考实现和讲解，在 Agent 工坊仓库里）：
-`https://github.com/hubooooooo/agent-workshop/tree/main/{目录}`，目录名为：
+**组件参考**（方案里的组件编号对应的参考实现和讲解，在 AgentForge（智铸台）仓库里）：
+`https://github.com/yuezehan49-dot/agent-forge/tree/main/{目录}`，目录名为：
 s01_agent_loop、s02_tool_use、s03_permission、s04_hooks、s05_todo_write、s06_subagent、s07_skill_loading、s08_context_compact、s09_memory、s10_task_system、s11_background_tasks、s12_cron_scheduler、s13_agent_teams、s14_mcp_plugin、s15_integrated_harness、s16_workflow_runtime、s17_goal_loop。每个目录里有 README.md（讲解）和 code.py（可运行的参考实现）。用到哪个组件再去读哪个，不要一次全读。

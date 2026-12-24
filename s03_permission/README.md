@@ -133,7 +133,7 @@ for block in tool_calls:
 ## 试一下
 
 ```sh
-cd agent-workshop
+cd agent-forge
 python s03_permission/code.py
 ```
 

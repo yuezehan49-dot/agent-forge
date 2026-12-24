@@ -163,7 +163,7 @@ def render_guide(ws: Path, plan: dict) -> str:
     w(AI_PROMPT.strip())
     w("```")
     w("")
-    w(f"参考组件来自 {APP_NAME}（MIT 许可，基于 agent-workshop 演进），仓库地址：{REPO_URL} 。")
+    w(f"参考组件来自 {APP_NAME}（MIT 许可），完整仓库与其余组件见 {REPO_URL} 。")
     w("")
     return "\n".join(out)
 

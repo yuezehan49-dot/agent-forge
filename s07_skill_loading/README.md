@@ -120,7 +120,7 @@ def load(self, name: str) -> str:
 ## 试一下
 
 ```sh
-cd agent-workshop
+cd agent-forge
 python s07_skill_loading/code.py
 ```
 

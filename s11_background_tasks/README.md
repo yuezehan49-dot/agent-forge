@@ -156,7 +156,7 @@ npm install 在后台运行时，Agent Loop 继续执行了 read_file。
 ## 试一下
 
 ```sh
-cd agent-workshop
+cd agent-forge
 python s11_background_tasks/code.py
 ```
 

@@ -136,7 +136,7 @@ for block in tool_calls:
 ## 试一下
 
 ```sh
-cd agent-workshop
+cd agent-forge
 python s02_tool_use/code.py
 ```
 

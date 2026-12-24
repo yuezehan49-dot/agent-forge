@@ -2,7 +2,7 @@
 """Agent 组件选型：把 14 个特征的判断（yes / no / later / unknown）换成 17 个组件的取舍。
 
 纯规则、可复现，不调模型、不联网，只用 Python 标准库（3.8+）。
-规则和数据与 Agent 工坊引擎的 blueprint/rules.py、blueprint/knowledge 一致（仓库测试会对照两边）。
+规则和数据与 AgentForge（智铸台）引擎的 blueprint/rules.py、blueprint/knowledge 一致（仓库测试会对照两边）。
 
 用法：
   python3 select_components.py --features                 列出 14 个特征问题（先回答它们）

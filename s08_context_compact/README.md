@@ -299,7 +299,7 @@ if compact_requested:
 ## 试一下
 
 ```sh
-cd agent-workshop
+cd agent-forge
 python s08_context_compact/code.py
 ```
 

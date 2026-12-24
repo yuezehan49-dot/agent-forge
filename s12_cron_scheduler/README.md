@@ -132,7 +132,7 @@ for job in fired:
 ## 试一下
 
 ```sh
-cd agent-workshop
+cd agent-forge
 python s12_cron_scheduler/code.py
 ```
 

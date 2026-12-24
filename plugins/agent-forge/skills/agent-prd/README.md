@@ -13,7 +13,7 @@
 
 ## 按你用的 AI 工具选一种用法
 
-到[下载页](https://github.com/hubooooooo/agent-workshop/releases/tag/agent-prd)下载文件：`agent-prd.skill` 给支持上传技能文件的工具，`agent-prd.zip` 给其他所有情况（解压后得到 `agent-prd` 文件夹）。两个文件内容一样。
+到[下载页](https://github.com/yuezehan49-dot/agent-forge/releases/tag/agent-prd)下载文件：`agent-prd.skill` 给支持上传技能文件的工具，`agent-prd.zip` 给其他所有情况（解压后得到 `agent-prd` 文件夹）。两个文件内容一样。
 
 ### AI 工具支持技能（Skills）
 
@@ -48,4 +48,4 @@
 
 ## 来源
 
-这套方法来自开源项目 [Agent 工坊](https://github.com/hubooooooo/agent-workshop)（MIT 许可），和它的引擎用同一套追问规则、组件选型规则和文档结构。
+这套方法来自开源项目 [AgentForge（智铸台）](https://github.com/yuezehan49-dot/agent-forge)（MIT 许可），和它的引擎用同一套追问规则、组件选型规则和文档结构。
