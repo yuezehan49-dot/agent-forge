@@ -46,6 +46,6 @@
 - 「再加一个功能：……」：PRD 升一版，方案里写明这一版改了什么。
 - 「按 PRD.md 和 方案.md 开始开发」：进入开发环节，这一步就不归 agent-prd 管了。
 
-## 来源
+## 许可
 
-这套方法来自开源项目 [AgentForge（智铸台）](https://github.com/yuezehan49-dot/agent-forge)（MIT 许可），和它的引擎用同一套追问规则、组件选型规则和文档结构。
+本技能采用 [MIT 许可证](../../../../LICENSE)。
